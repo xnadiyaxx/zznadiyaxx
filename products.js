@@ -16,27 +16,47 @@
    ===================================================================== */
 window.NADIYA_PRODUCTS = [
   {
-    "id": "puku-005",
+    "id": "puku-006",
     "category": "naiset",
-    "published": "2026-11-29T14.37.53\u002B02:00",
+    "published": "2026-11-30T20.32.52\u002B02:00",
     "sold": null,
     "price": null,
-    "source": "20261129-132917-c75d",
+    "source": "20261130-202023-19a6",
     "images": [
       {
-        "small": "images/products/puku-005-1-s.jpg",
-        "large": "images/products/puku-005-1.jpg"
+        "small": "images/products/puku-006-1-s.jpg",
+        "large": "images/products/puku-006-1.jpg"
+      },
+      {
+        "small": "images/products/puku-006-2-s.jpg",
+        "large": "images/products/puku-006-2.jpg"
+      },
+      {
+        "small": "images/products/puku-006-3-s.jpg",
+        "large": "images/products/puku-006-3.jpg"
+      },
+      {
+        "small": "images/products/puku-006-4-s.jpg",
+        "large": "images/products/puku-006-4.jpg"
+      },
+      {
+        "small": "images/products/puku-006-5-s.jpg",
+        "large": "images/products/puku-006-5.jpg"
+      },
+      {
+        "small": "images/products/puku-006-6-s.jpg",
+        "large": "images/products/puku-006-6.jpg"
       }
     ],
     "name": {
-      "fi": "Kukkakoristeltu mekko",
-      "en": "Floral Dress",
-      "fa": "پیراهن گلنگار"
+      "fi": "Do Damana Khal -malli",
+      "en": "Do Damana Khal Design",
+      "fa": "مدل دو دامنه خال"
     },
     "desc": {
-      "fi": "Kukkakoristeltu mekko, joka henkii aitoutta ja kauneutta.",
-      "en": "A floral dress full of authenticity and beauty.",
-      "fa": "پیراهن گلنگار اصالت و زیبای"
+      "fi": "Malli \u0022Do Damana Khal\u0022 kertoo aitoudesta ja kauneudesta, joka ei koskaan mene pois muodista. Se kantaa sisällään tarinan siitä, kun äitimme ja isoäitimme olivat morsiamia. Se on perintö menneiltä sukupolvilta, joka loistaa tänäkin päivänä uudella ilmeellä.",
+      "en": "The \u0022Do Damana Khal\u0022 design is a story of authenticity and beauty that never goes out of fashion. It carries the story of our mothers and grandmothers becoming brides, a legacy from past generations that still shines today with a fresh look.",
+      "fa": "مدل «دو دامنه خال»؛ روایتی از اصالت و زیبایی که هیچ‌گاه از مد نمی‌افتد. قصه عروس شدن مادران و مادربزرگ‌هایمان را در دل خود دارد؛ میراثی از نسل‌های گذشته که امروز با رنگ‌وبویی تازه، همچنان می‌درخشد. ❤"
     }
   },
   {
