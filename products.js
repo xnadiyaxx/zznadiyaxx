@@ -16,6 +16,50 @@
    ===================================================================== */
 window.NADIYA_PRODUCTS = [
   {
+    "id": "puku-008",
+    "category": "naiset",
+    "published": "2026-12-01T23.52.05\u002B02:00",
+    "sold": null,
+    "price": null,
+    "source": "20261201-201035-7fa3",
+    "images": [
+      {
+        "small": "images/products/puku-008-1-s.jpg",
+        "large": "images/products/puku-008-1.jpg"
+      },
+      {
+        "small": "images/products/puku-008-2-s.jpg",
+        "large": "images/products/puku-008-2.jpg"
+      },
+      {
+        "small": "images/products/puku-008-3-s.jpg",
+        "large": "images/products/puku-008-3.jpg"
+      },
+      {
+        "small": "images/products/puku-008-4-s.jpg",
+        "large": "images/products/puku-008-4.jpg"
+      },
+      {
+        "small": "images/products/puku-008-5-s.jpg",
+        "large": "images/products/puku-008-5.jpg"
+      },
+      {
+        "small": "images/products/puku-008-6-s.jpg",
+        "large": "images/products/puku-008-6.jpg"
+      }
+    ],
+    "name": {
+      "fi": "Kaksiosainen hame, harvinainen väri",
+      "en": "Two-Layer Skirt in a Rare Colour",
+      "fa": "دامن دو لایه به رنگ کمیاب"
+    },
+    "desc": {
+      "fi": "Malli, jossa on kaksi helmaa, harvinaisessa värissä. Kaulusosassa on käsin tehtyä ompelutyötä. Saatavana eri kokoja.",
+      "en": "A two-hem design in a rare colour. The neckline features hand-stitched work. Available in different sizes.",
+      "fa": "مدل  دو دامنه با رنگ کم یاب\uD83D\uDCAF\nکار دست دوزی در قسمت یخن ✨\uD83D\uDCAF\nموجود در سایز های مختلف\uD83E\uDD0C\uD83D\uDCAB"
+    }
+  },
+  {
     "id": "puku-007",
     "category": "naiset",
     "published": "2026-12-01T23.49.17\u002B02:00",
