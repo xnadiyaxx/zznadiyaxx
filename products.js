@@ -16,6 +16,50 @@
    ===================================================================== */
 window.NADIYA_PRODUCTS = [
   {
+    "id": "puku-007",
+    "category": "naiset",
+    "published": "2026-12-01T23.49.17\u002B02:00",
+    "sold": null,
+    "price": null,
+    "source": "20261201-200604-071d",
+    "images": [
+      {
+        "small": "images/products/puku-007-1-s.jpg",
+        "large": "images/products/puku-007-1.jpg"
+      },
+      {
+        "small": "images/products/puku-007-2-s.jpg",
+        "large": "images/products/puku-007-2.jpg"
+      },
+      {
+        "small": "images/products/puku-007-3-s.jpg",
+        "large": "images/products/puku-007-3.jpg"
+      },
+      {
+        "small": "images/products/puku-007-4-s.jpg",
+        "large": "images/products/puku-007-4.jpg"
+      },
+      {
+        "small": "images/products/puku-007-5-s.jpg",
+        "large": "images/products/puku-007-5.jpg"
+      },
+      {
+        "small": "images/products/puku-007-6-s.jpg",
+        "large": "images/products/puku-007-6.jpg"
+      }
+    ],
+    "name": {
+      "fi": "Kaksihelmainen mekko",
+      "en": "Double-Skirt Dress",
+      "fa": "لباس دو دامنه"
+    },
+    "desc": {
+      "fi": "Kaksihelmainen mekkomalli erityisessä värissä. Sopii kaikkiin juhliin ja kulttuuritilaisuuksiin.",
+      "en": "A double-skirt dress in a special colour, suitable for all gatherings and cultural events.",
+      "fa": "مدل لباس دو دامنه رنگ خاصت مناسب برای تمامی مجالس و مراسم های فرهنگی \uD83D\uDCAF✨"
+    }
+  },
+  {
     "id": "puku-006",
     "category": "naiset",
     "published": "2026-11-30T20.32.52\u002B02:00",
@@ -57,30 +101,6 @@ window.NADIYA_PRODUCTS = [
       "fi": "Malli \u0022Do Damana Khal\u0022 kertoo aitoudesta ja kauneudesta, joka ei koskaan mene pois muodista. Se kantaa sisällään tarinan siitä, kun äitimme ja isoäitimme olivat morsiamia. Se on perintö menneiltä sukupolvilta, joka loistaa tänäkin päivänä uudella ilmeellä.",
       "en": "The \u0022Do Damana Khal\u0022 design is a story of authenticity and beauty that never goes out of fashion. It carries the story of our mothers and grandmothers becoming brides, a legacy from past generations that still shines today with a fresh look.",
       "fa": "مدل «دو دامنه خال»؛ روایتی از اصالت و زیبایی که هیچ‌گاه از مد نمی‌افتد. قصه عروس شدن مادران و مادربزرگ‌هایمان را در دل خود دارد؛ میراثی از نسل‌های گذشته که امروز با رنگ‌وبویی تازه، همچنان می‌درخشد. ❤"
-    }
-  },
-  {
-    "id": "puku-004",
-    "category": "naiset",
-    "published": "2026-11-29T14.37.52\u002B02:00",
-    "sold": null,
-    "price": null,
-    "source": "20261129-131600-e331",
-    "images": [
-      {
-        "small": "images/products/puku-004-1-s.jpg",
-        "large": "images/products/puku-004-1.jpg"
-      }
-    ],
-    "name": {
-      "fi": "Käsin ommellut chadorit",
-      "en": "Hand-sewn Chadors",
-      "fa": "چادرهای دست‌دوز"
-    },
-    "desc": {
-      "fi": "Käsin ommellut chadorit eri väreissä.",
-      "en": "Hand-sewn chadors in different colours.",
-      "fa": "چادر های دست دوز در رنگ‌های مختلف"
     }
   }
 ];
