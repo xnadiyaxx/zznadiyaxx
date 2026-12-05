@@ -16,6 +16,86 @@
    ===================================================================== */
 window.NADIYA_PRODUCTS = [
   {
+    "id": "puku-010",
+    "category": "naiset",
+    "published": "2026-12-05T22.51.34\u002B02:00",
+    "sold": null,
+    "price": null,
+    "source": "20261205-214320-bab6",
+    "images": [
+      {
+        "small": "images/products/puku-010-1-s.jpg",
+        "large": "images/products/puku-010-1.jpg"
+      },
+      {
+        "small": "images/products/puku-010-2-s.jpg",
+        "large": "images/products/puku-010-2.jpg"
+      },
+      {
+        "small": "images/products/puku-010-3-s.jpg",
+        "large": "images/products/puku-010-3.jpg"
+      },
+      {
+        "small": "images/products/puku-010-4-s.jpg",
+        "large": "images/products/puku-010-4.jpg"
+      }
+    ],
+    "name": {
+      "fi": "Käsintehty sporttityylinen vaate",
+      "en": "Handmade Sporty Style Piece",
+      "fa": "اسپرت دست‌ساز زنانه"
+    },
+    "desc": {
+      "fi": "Sporttinen vaate, jolla on aidot juuret ja erilainen design. Se yhdistää taidon ja modernin maun. Kaikki yksityiskohdat on tehty käsin, jotta kauneus ei näy vain ulkonäössä, vaan vaate esittelee myös afganistanilaisten naisten taidetta ja kauneutta.",
+      "en": "A sporty piece with authentic roots and a distinctive design, blending art with modern taste. Every detail is handmade, so its beauty lies not only in its appearance but also in how it showcases the art and beauty of Afghan women.",
+      "fa": "اسپرت با ریشه‌ای اصیل و طراحی متفاوت؛ تلفیقی از هنر و سلیقه مدرن.\nتمام جزئیات کار دست هست  تا زیبایی آن فقط در ظاهرش نباشد، بلکه هنر و زیبای زنان افغانستان را نمایشگر باشد."
+    }
+  },
+  {
+    "id": "puku-009",
+    "category": "naiset",
+    "published": "2026-12-05T22.51.33\u002B02:00",
+    "sold": null,
+    "price": null,
+    "source": "20261205-213932-464c",
+    "images": [
+      {
+        "small": "images/products/puku-009-1-s.jpg",
+        "large": "images/products/puku-009-1.jpg"
+      },
+      {
+        "small": "images/products/puku-009-2-s.jpg",
+        "large": "images/products/puku-009-2.jpg"
+      },
+      {
+        "small": "images/products/puku-009-3-s.jpg",
+        "large": "images/products/puku-009-3.jpg"
+      },
+      {
+        "small": "images/products/puku-009-4-s.jpg",
+        "large": "images/products/puku-009-4.jpg"
+      },
+      {
+        "small": "images/products/puku-009-5-s.jpg",
+        "large": "images/products/puku-009-5.jpg"
+      },
+      {
+        "small": "images/products/puku-009-6-s.jpg",
+        "large": "images/products/puku-009-6.jpg"
+      }
+    ],
+    "name": {
+      "fi": "Sporttinen naisten vaate",
+      "en": "Sporty Women\u0027s Outfit",
+      "fa": "لباس اسپرت زنانه"
+    },
+    "desc": {
+      "fi": "Sporttinen vaate, jolla on aidot juuret ja erilainen muotoilu. Se yhdistää taidetta ja modernia makua. Kaikki yksityiskohdat on tehty käsin, jotta kauneus ei ole vain ulkonäössä, vaan vaate tuo esiin myös afganistanilaisten naisten taidon ja kauneuden.",
+      "en": "A sporty outfit with authentic roots and a distinctive design, blending art with modern taste. Every detail is handmade, so its beauty lies not only in its appearance but also in how it showcases the art and beauty of Afghan women.",
+      "fa": "اسپرت با ریشه‌ای اصیل و طراحی متفاوت؛ تلفیقی از هنر و سلیقه مدرن.\nتمام جزئیات کار دست هست  تا زیبایی آن فقط در ظاهرش نباشد،بلکه هنر و زیبای زنان افغانستان را نمایشگر باشد."
+    }
+  },
+  {
     "id": "puku-008",
     "category": "naiset",
     "published": "2026-12-01T23.52.05\u002B02:00",
