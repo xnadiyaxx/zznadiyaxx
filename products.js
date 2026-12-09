@@ -16,6 +16,226 @@
    ===================================================================== */
 window.NADIYA_PRODUCTS = [
   {
+    "id": "puku-015",
+    "category": "naiset",
+    "published": "2026-12-10T00.10.58\u002B02:00",
+    "sold": null,
+    "price": null,
+    "source": "20261210-000944-0ebc",
+    "images": [
+      {
+        "small": "images/products/puku-015-1-s.jpg",
+        "large": "images/products/puku-015-1.jpg"
+      },
+      {
+        "small": "images/products/puku-015-2-s.jpg",
+        "large": "images/products/puku-015-2.jpg"
+      },
+      {
+        "small": "images/products/puku-015-3-s.jpg",
+        "large": "images/products/puku-015-3.jpg"
+      },
+      {
+        "small": "images/products/puku-015-4-s.jpg",
+        "large": "images/products/puku-015-4.jpg"
+      },
+      {
+        "small": "images/products/puku-015-5-s.jpg",
+        "large": "images/products/puku-015-5.jpg"
+      },
+      {
+        "small": "images/products/puku-015-6-s.jpg",
+        "large": "images/products/puku-015-6.jpg"
+      },
+      {
+        "small": "images/products/puku-015-7-s.jpg",
+        "large": "images/products/puku-015-7.jpg"
+      },
+      {
+        "small": "images/products/puku-015-8-s.jpg",
+        "large": "images/products/puku-015-8.jpg"
+      },
+      {
+        "small": "images/products/puku-015-9-s.jpg",
+        "large": "images/products/puku-015-9.jpg"
+      }
+    ],
+    "name": {
+      "fi": "Vihreä käsin ommeltu hazara-asu",
+      "en": "Green Hand-Stitched Hazara Outfit",
+      "fa": "لباس سبز دست‌دوز هزارگی"
+    },
+    "desc": {
+      "fi": "Vihreä, kuin luonto ja arvokas kuin aitous. Tämä asu on enemmän kuin pelkkä vaate: se on tuntikausien rakkauden, hienostuneisuuden ja taidon tulos. Jokaisen kuvion ja jokaisen ompeleen ovat luoneet kädet, jotka työskentelivät kärsivällisesti ja intohimolla. Asu on kokonaan käsin ommeltu, ja sen juuret ovat aidossa hazaralaisessa kulttuurissa ja taiteessa. Sen kauneudessa rakkaus aitouteen näkyy jokaisessa ompeleessa.",
+      "en": "Green, as beautiful as nature and as dignified as authenticity. This outfit is more than just a piece of clothing: it is the result of hours of love, delicacy and the artistry of hands that created every motif and every stitch with patience and passion. Entirely hand-stitched, with roots in authentic Hazara culture and art. In its beauty, the love of authenticity can be seen in every stitch.",
+      "fa": "سبز، به زیبایی طبیعت و به وقار اصالت \uD83D\uDC9A\uD83C\uDF3F\nاین لباس فقط یک پوشش نیست؛ حاصل ساعت‌ها عشق، ظرافت و هنر دستانی است که هر نقش و هر دوخت آن را با حوصله و ذوق آفریده‌اند.\nتماماً دست‌دوز، با ریشه‌هایی از فرهنگ و هنر اصیل هزارگی؛ زیبایی‌ای که در هر کوک آن می‌توان عشق به اصالت را دید."
+    }
+  },
+  {
+    "id": "puku-014",
+    "category": "naiset",
+    "published": "2026-12-10T00.10.57\u002B02:00",
+    "sold": null,
+    "price": null,
+    "source": "20261210-000643-f4d4",
+    "images": [
+      {
+        "small": "images/products/puku-014-1-s.jpg",
+        "large": "images/products/puku-014-1.jpg"
+      },
+      {
+        "small": "images/products/puku-014-2-s.jpg",
+        "large": "images/products/puku-014-2.jpg"
+      },
+      {
+        "small": "images/products/puku-014-3-s.jpg",
+        "large": "images/products/puku-014-3.jpg"
+      },
+      {
+        "small": "images/products/puku-014-4-s.jpg",
+        "large": "images/products/puku-014-4.jpg"
+      }
+    ],
+    "name": {
+      "fi": "Hazaragi-naisten vaate",
+      "en": "Hazaragi Women\u0027s Clothing",
+      "fa": "لباس زنانه هزارگی"
+    },
+    "desc": {
+      "fi": "Voimakkaiden värien yhdistelmä, joka yhdessä käsityötaiteen ja hazaragi-vaatteen aitouden kanssa luo erilaisen ja upean ilmeen.",
+      "en": "A combination of bold colours that, together with the handcrafted artistry and authenticity of Hazaragi clothing, creates a distinctive and magnificent look.",
+      "fa": "ترکیبی از رنگ‌های پرقدرت که در کنار هنر دست و اصالت لباس هزارگی، جلوه‌ای متفاوت و باشکوه می‌آفریند."
+    }
+  },
+  {
+    "id": "puku-013",
+    "category": "naiset",
+    "published": "2026-12-10T00.10.56\u002B02:00",
+    "sold": null,
+    "price": null,
+    "source": "20261210-000315-7709",
+    "images": [
+      {
+        "small": "images/products/puku-013-1-s.jpg",
+        "large": "images/products/puku-013-1.jpg"
+      },
+      {
+        "small": "images/products/puku-013-2-s.jpg",
+        "large": "images/products/puku-013-2.jpg"
+      },
+      {
+        "small": "images/products/puku-013-3-s.jpg",
+        "large": "images/products/puku-013-3.jpg"
+      },
+      {
+        "small": "images/products/puku-013-4-s.jpg",
+        "large": "images/products/puku-013-4.jpg"
+      },
+      {
+        "small": "images/products/puku-013-5-s.jpg",
+        "large": "images/products/puku-013-5.jpg"
+      },
+      {
+        "small": "images/products/puku-013-6-s.jpg",
+        "large": "images/products/puku-013-6.jpg"
+      },
+      {
+        "small": "images/products/puku-013-7-s.jpg",
+        "large": "images/products/puku-013-7.jpg"
+      }
+    ],
+    "name": {
+      "fi": "Hapankirsikanvärinen hazaravaate",
+      "en": "Sour Cherry Hazaragi Garment",
+      "fa": "لباس آلبالویی هزارگی"
+    },
+    "desc": {
+      "fi": "Hapankirsikka on rakkauden, rohkeuden ja loiston väri. Syvä ja silmiä hivelevä sävy yhdessä aidon hazaralaisen taiteen kanssa tuo kauneuden esiin sanan todellisessa merkityksessä. Se yhdistää hienostuneisuutta, arvokkuutta ja aitoutta, joka kestää aina.",
+      "en": "Sour cherry is the colour of love, boldness and splendour. A deep, eye-catching shade that, together with authentic Hazaragi art, brings beauty to life in the truest sense of the word. A blend of elegance, dignity and authenticity that lasts forever.",
+      "fa": "آلبالویی؛ رنگ عشق، جسارت و شکوه ❤️\uD83C\uDF52\nرنگی عمیق و چشم‌نواز که در کنار هنر اصیل هزارگی، زیبایی را به معنای واقعی کلمه به تصویر می‌کشد.\nترکیبی از ظرافت، وقار و اصالتی که همیشه ماندگار است. ❤️"
+    }
+  },
+  {
+    "id": "puku-012",
+    "category": "naiset",
+    "published": "2026-12-10T00.10.55\u002B02:00",
+    "sold": null,
+    "price": null,
+    "source": "20261210-000031-8f7c",
+    "images": [
+      {
+        "small": "images/products/puku-012-1-s.jpg",
+        "large": "images/products/puku-012-1.jpg"
+      },
+      {
+        "small": "images/products/puku-012-2-s.jpg",
+        "large": "images/products/puku-012-2.jpg"
+      },
+      {
+        "small": "images/products/puku-012-3-s.jpg",
+        "large": "images/products/puku-012-3.jpg"
+      },
+      {
+        "small": "images/products/puku-012-4-s.jpg",
+        "large": "images/products/puku-012-4.jpg"
+      },
+      {
+        "small": "images/products/puku-012-5-s.jpg",
+        "large": "images/products/puku-012-5.jpg"
+      },
+      {
+        "small": "images/products/puku-012-6-s.jpg",
+        "large": "images/products/puku-012-6.jpg"
+      }
+    ],
+    "name": {
+      "fi": "Vihreä hazaralaisvaate",
+      "en": "Green Hazaragi Dress",
+      "fa": "لباس سبز هزارگی"
+    },
+    "desc": {
+      "fi": "Vihreä on rauhan, arvokkuuden ja elämän väri. Kun hazaralainen aitous yhdistyy vihreän värin kauneuteen, tuloksena on vaate, jota ei vain pidetä päällä, vaan joka kertoo kulttuuristamme, taiteestamme ja identiteetistämme. Kauneus on aitoudessa, ja aitous ei koskaan mene pois muodista.",
+      "en": "Green is the colour of calm, dignity and life. When Hazaragi authenticity meets the beauty of green, the result is a garment that is not simply worn, but tells the story of our culture, art and identity. Beauty lies in authenticity, and authenticity never goes out of fashion.",
+      "fa": "سبز، رنگ آرامش، وقار و زندگی است. \uD83D\uDC9A\nوقتی اصالت هزارگی با زیبایی رنگ سبز گره می‌خورد، نتیجه لباسی می‌شود که فقط پوشیده نمی‌شود؛ بلکه روایتگر فرهنگ، هنر و هویت ماست. \uD83C\uDF3F\nزیبایی در اصالت است، و اصالت هرگز از مد نمی‌افتد. \uD83D\uDC9A"
+    }
+  },
+  {
+    "id": "puku-011",
+    "category": "naiset",
+    "published": "2026-12-10T00.10.54\u002B02:00",
+    "sold": null,
+    "price": null,
+    "source": "20261209-235815-599d",
+    "images": [
+      {
+        "small": "images/products/puku-011-1-s.jpg",
+        "large": "images/products/puku-011-1.jpg"
+      },
+      {
+        "small": "images/products/puku-011-2-s.jpg",
+        "large": "images/products/puku-011-2.jpg"
+      },
+      {
+        "small": "images/products/puku-011-3-s.jpg",
+        "large": "images/products/puku-011-3.jpg"
+      },
+      {
+        "small": "images/products/puku-011-4-s.jpg",
+        "large": "images/products/puku-011-4.jpg"
+      }
+    ],
+    "name": {
+      "fi": "Pilkullinen asu käsinkirjaillulla kauluksella",
+      "en": "Polka Dot Outfit with Embroidered Neckline",
+      "fa": "لباس خال‌دار با یخن دست‌دوزی"
+    },
+    "desc": {
+      "fi": "Kaksihelmainen, kauttaaltaan pilkullinen asu, jossa on käsin kirjailtu kaulus. Eri värejä. Sopii kaikenlaisiin juhliin ja tilaisuuksiin.",
+      "en": "A double-skirt outfit with polka dots all over and a hand-embroidered neckline. Available in different colours. Suitable for any kind of gathering.",
+      "fa": "دو دامنه خال تمام یخن دست دوزی \nرنگ متفاوت مناسب هر نوع محفل\uD83E\uDD0C\uD83D\uDCAF"
+    }
+  },
+  {
     "id": "puku-010",
     "category": "naiset",
     "published": "2026-12-05T22.51.34\u002B02:00",
