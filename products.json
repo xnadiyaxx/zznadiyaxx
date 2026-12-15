@@ -1,11 +1,55 @@
 {
   "version": 1,
-  "updated": "2026-12-10T00.11.36\u002B02:00",
+  "updated": "2026-12-15T19.00.10\u002B02:00",
   "counters": {
-    "puku": 15,
+    "puku": 16,
     "koru": 1
   },
   "products": [
+    {
+      "id": "puku-016",
+      "category": "naiset",
+      "published": "2026-12-15T19.00.03\u002B02:00",
+      "sold": null,
+      "price": null,
+      "source": "20261215-183543-6264",
+      "images": [
+        {
+          "small": "images/products/puku-016-1-s.jpg",
+          "large": "images/products/puku-016-1.jpg"
+        },
+        {
+          "small": "images/products/puku-016-2-s.jpg",
+          "large": "images/products/puku-016-2.jpg"
+        },
+        {
+          "small": "images/products/puku-016-3-s.jpg",
+          "large": "images/products/puku-016-3.jpg"
+        },
+        {
+          "small": "images/products/puku-016-4-s.jpg",
+          "large": "images/products/puku-016-4.jpg"
+        },
+        {
+          "small": "images/products/puku-016-5-s.jpg",
+          "large": "images/products/puku-016-5.jpg"
+        },
+        {
+          "small": "images/products/puku-016-6-s.jpg",
+          "large": "images/products/puku-016-6.jpg"
+        }
+      ],
+      "name": {
+        "fi": "Kaunis ja arvokas naisten vaate",
+        "en": "Beautiful and Dignified Women\u0027s Wear",
+        "fa": "لباس زنانهٔ زیبا و باوقار"
+      },
+      "desc": {
+        "fi": "Valinta niille, joiden makuun kuuluvat kauneus sekä arvokkuus ja loisto.",
+        "en": "A choice for those whose taste favours beauty alongside dignity and splendour.",
+        "fa": "انتخابی برای سلیقه‌هایی که زیبایی را در کنار وقار و شکوه می‌پسنداد\uD83E\uDD0C\uD83D\uDCAF✨"
+      }
+    },
     {
       "id": "puku-015",
       "category": "naiset",
