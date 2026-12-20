@@ -16,6 +16,194 @@
    ===================================================================== */
 window.NADIYA_PRODUCTS = [
   {
+    "id": "puku-020",
+    "category": "naiset",
+    "published": "2026-12-20T19.00.06\u002B02:00",
+    "sold": null,
+    "price": null,
+    "source": "20261220-122430-a7d9",
+    "images": [
+      {
+        "small": "images/products/puku-020-1-s.jpg",
+        "large": "images/products/puku-020-1.jpg"
+      },
+      {
+        "small": "images/products/puku-020-2-s.jpg",
+        "large": "images/products/puku-020-2.jpg"
+      },
+      {
+        "small": "images/products/puku-020-3-s.jpg",
+        "large": "images/products/puku-020-3.jpg"
+      },
+      {
+        "small": "images/products/puku-020-4-s.jpg",
+        "large": "images/products/puku-020-4.jpg"
+      },
+      {
+        "small": "images/products/puku-020-5-s.jpg",
+        "large": "images/products/puku-020-5.jpg"
+      },
+      {
+        "small": "images/products/puku-020-6-s.jpg",
+        "large": "images/products/puku-020-6.jpg"
+      },
+      {
+        "small": "images/products/puku-020-7-s.jpg",
+        "large": "images/products/puku-020-7.jpg"
+      },
+      {
+        "small": "images/products/puku-020-8-s.jpg",
+        "large": "images/products/puku-020-8.jpg"
+      }
+    ],
+    "name": {
+      "fi": "Khal-e Arus -naisten vaate",
+      "en": "Khal-e Arus Women\u0027s Wear",
+      "fa": "خال عروس، لباس زنانه"
+    },
+    "desc": {
+      "fi": "Khal-e Arus – luonnon rauhan väriä ja hazaralaisen aitouden loistoa.",
+      "en": "Khal-e Arus – in the colour of nature\u0027s calm and the splendour of Hazaragi authenticity.",
+      "fa": "خال عروس؛ به رنگ آرامش طبیعت و به شکوه اصالت هزارگی✨\uD83D\uDCAF\uD83D\uDC9A"
+    }
+  },
+  {
+    "id": "puku-019",
+    "category": "naiset",
+    "published": "2026-12-20T19.00.05\u002B02:00",
+    "sold": null,
+    "price": null,
+    "source": "20261220-122129-02e4",
+    "images": [
+      {
+        "small": "images/products/puku-019-1-s.jpg",
+        "large": "images/products/puku-019-1.jpg"
+      },
+      {
+        "small": "images/products/puku-019-2-s.jpg",
+        "large": "images/products/puku-019-2.jpg"
+      },
+      {
+        "small": "images/products/puku-019-3-s.jpg",
+        "large": "images/products/puku-019-3.jpg"
+      },
+      {
+        "small": "images/products/puku-019-4-s.jpg",
+        "large": "images/products/puku-019-4.jpg"
+      },
+      {
+        "small": "images/products/puku-019-5-s.jpg",
+        "large": "images/products/puku-019-5.jpg"
+      }
+    ],
+    "name": {
+      "fi": "Khal-e Arus",
+      "en": "Khal-e Arus",
+      "fa": "خال عروس"
+    },
+    "desc": {
+      "fi": "Khal-e Arus: meren rauhan värinen ja taivaan rajattoman loiston kaltainen.",
+      "en": "Khal-e Arus: in the colour of the sea\u0027s calm and with the boundless splendour of the sky.",
+      "fa": "خال عروس؛ به رنگ آرامش دریا و به شکوه بی‌کران آسمان\uD83C\uDF0A✨\uD83D\uDCAF"
+    }
+  },
+  {
+    "id": "puku-018",
+    "category": "naiset",
+    "published": "2026-12-20T19.00.04\u002B02:00",
+    "sold": null,
+    "price": null,
+    "source": "20261220-121621-9b53",
+    "images": [
+      {
+        "small": "images/products/puku-018-1-s.jpg",
+        "large": "images/products/puku-018-1.jpg"
+      },
+      {
+        "small": "images/products/puku-018-2-s.jpg",
+        "large": "images/products/puku-018-2.jpg"
+      },
+      {
+        "small": "images/products/puku-018-3-s.jpg",
+        "large": "images/products/puku-018-3.jpg"
+      },
+      {
+        "small": "images/products/puku-018-4-s.jpg",
+        "large": "images/products/puku-018-4.jpg"
+      },
+      {
+        "small": "images/products/puku-018-5-s.jpg",
+        "large": "images/products/puku-018-5.jpg"
+      },
+      {
+        "small": "images/products/puku-018-6-s.jpg",
+        "large": "images/products/puku-018-6.jpg"
+      },
+      {
+        "small": "images/products/puku-018-7-s.jpg",
+        "large": "images/products/puku-018-7.jpg"
+      }
+    ],
+    "name": {
+      "fi": "Golnakar-vaate naisille",
+      "en": "Golnakar Women\u0027s Clothing",
+      "fa": "لباس زنانهٔ گلنکار"
+    },
+    "desc": {
+      "fi": "Golnakar – tarina, joka on yhtä vanha kuin useiden äitiemme sukupolvien muistot ja joka loistaa yhä tämän päivän kauneuden kehyksessä.",
+      "en": "Golnakar – a story as old as the memories of many generations of our mothers, still shining today in a frame of modern beauty.",
+      "fa": "گلنکار؛ قصه‌ای به قدمت خاطرات چندین نسل از مادران ما، که هنوز هم در قاب زیبایی امروز می‌درخشد✨\uD83D\uDCAF"
+    }
+  },
+  {
+    "id": "puku-017",
+    "category": "naiset",
+    "published": "2026-12-20T19.00.03\u002B02:00",
+    "sold": null,
+    "price": null,
+    "source": "20261220-121012-5cb1",
+    "images": [
+      {
+        "small": "images/products/puku-017-1-s.jpg",
+        "large": "images/products/puku-017-1.jpg"
+      },
+      {
+        "small": "images/products/puku-017-2-s.jpg",
+        "large": "images/products/puku-017-2.jpg"
+      },
+      {
+        "small": "images/products/puku-017-3-s.jpg",
+        "large": "images/products/puku-017-3.jpg"
+      },
+      {
+        "small": "images/products/puku-017-4-s.jpg",
+        "large": "images/products/puku-017-4.jpg"
+      },
+      {
+        "small": "images/products/puku-017-5-s.jpg",
+        "large": "images/products/puku-017-5.jpg"
+      },
+      {
+        "small": "images/products/puku-017-6-s.jpg",
+        "large": "images/products/puku-017-6.jpg"
+      },
+      {
+        "small": "images/products/puku-017-7-s.jpg",
+        "large": "images/products/puku-017-7.jpg"
+      }
+    ],
+    "name": {
+      "fi": "Hazaralainen naisten vaate",
+      "en": "Hazaragi Women\u0027s Garment",
+      "fa": "لباس زنانه هزارگی"
+    },
+    "desc": {
+      "fi": "Sekoitus naisellista hienovaraisuutta, nuoruuden intoa ja aitoutta, jonka juuret ovat syvällä hazaralaisen kulttuurin kudoksessa.",
+      "en": "A blend of feminine delicacy, youthful passion and authenticity, rooted in the very fabric of Hazaragi culture.",
+      "fa": "آمیخته‌ای از لطافت زنانه، شور جوانی و اصالتی که در تار و پود فرهنگ هزارگی ریشه دارد✨\uD83D\uDCAF"
+    }
+  },
+  {
     "id": "puku-016",
     "category": "naiset",
     "published": "2026-12-15T19.00.03\u002B02:00",
