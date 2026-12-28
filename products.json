@@ -1,11 +1,71 @@
 {
   "version": 1,
-  "updated": "2026-12-20T19.00.32\u002B02:00",
+  "updated": "2026-12-28T12.30.58\u002B02:00",
   "counters": {
-    "puku": 20,
+    "puku": 21,
     "koru": 1
   },
   "products": [
+    {
+      "id": "puku-021",
+      "category": "naiset",
+      "published": "2026-12-28T12.30.48\u002B02:00",
+      "sold": null,
+      "price": null,
+      "source": "20261227-194421-977e",
+      "images": [
+        {
+          "small": "images/products/puku-021-1-s.jpg",
+          "large": "images/products/puku-021-1.jpg"
+        },
+        {
+          "small": "images/products/puku-021-2-s.jpg",
+          "large": "images/products/puku-021-2.jpg"
+        },
+        {
+          "small": "images/products/puku-021-3-s.jpg",
+          "large": "images/products/puku-021-3.jpg"
+        },
+        {
+          "small": "images/products/puku-021-4-s.jpg",
+          "large": "images/products/puku-021-4.jpg"
+        },
+        {
+          "small": "images/products/puku-021-5-s.jpg",
+          "large": "images/products/puku-021-5.jpg"
+        },
+        {
+          "small": "images/products/puku-021-6-s.jpg",
+          "large": "images/products/puku-021-6.jpg"
+        },
+        {
+          "small": "images/products/puku-021-7-s.jpg",
+          "large": "images/products/puku-021-7.jpg"
+        },
+        {
+          "small": "images/products/puku-021-8-s.jpg",
+          "large": "images/products/puku-021-8.jpg"
+        },
+        {
+          "small": "images/products/puku-021-9-s.jpg",
+          "large": "images/products/puku-021-9.jpg"
+        },
+        {
+          "small": "images/products/puku-021-10-s.jpg",
+          "large": "images/products/puku-021-10.jpg"
+        }
+      ],
+      "name": {
+        "fi": "Tyylikäs naisten asu",
+        "en": "Elegant Women\u0027s Outfit",
+        "fa": "لباس زنانه شیک"
+      },
+      "desc": {
+        "fi": "Arvokkuutta värin valinnassa, rohkeutta kauneudessa, loistoa naisellisuudessa. Sopii viralliseen tilaisuuteen. Tätä asua pukiessasi edustat tyylikkäästi oman maasi kulttuuria.",
+        "en": "Dignity in the choice of colour, boldness in beauty, splendour in femininity. Suitable for formal occasions. Wearing this outfit, you represent the culture of your country at the height of elegance.",
+        "fa": "وقار در انتخاب رنگ\uD83D\uDCAF\nجسارت در زیبایی،\uD83D\uDE0E\uD83D\uDCAF\nشکوه در زنانگی✨\uD83D\uDCAF\nمناسب برای مراسم هایی رسمی\uD83E\uDD0C\nبا پوشیدن این چپ در اوج شیک بودن فرهنگ کشورت رو نماینده \uD83D\uDE09\uD83E\uDD0C"
+      }
+    },
     {
       "id": "puku-020",
       "category": "naiset",
