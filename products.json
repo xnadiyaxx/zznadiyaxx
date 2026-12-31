@@ -1,11 +1,71 @@
 {
   "version": 1,
-  "updated": "2026-12-31T15.55.04\u002B02:00",
+  "updated": "2026-12-31T16.41.26\u002B02:00",
   "counters": {
-    "puku": 22,
+    "puku": 23,
     "koru": 1
   },
   "products": [
+    {
+      "id": "puku-023",
+      "category": "naiset",
+      "published": "2026-12-31T16.41.15\u002B02:00",
+      "sold": null,
+      "price": null,
+      "source": "20261231-163844-0e2f",
+      "images": [
+        {
+          "small": "images/products/puku-023-1-s.jpg",
+          "large": "images/products/puku-023-1.jpg"
+        },
+        {
+          "small": "images/products/puku-023-2-s.jpg",
+          "large": "images/products/puku-023-2.jpg"
+        },
+        {
+          "small": "images/products/puku-023-3-s.jpg",
+          "large": "images/products/puku-023-3.jpg"
+        },
+        {
+          "small": "images/products/puku-023-4-s.jpg",
+          "large": "images/products/puku-023-4.jpg"
+        },
+        {
+          "small": "images/products/puku-023-5-s.jpg",
+          "large": "images/products/puku-023-5.jpg"
+        },
+        {
+          "small": "images/products/puku-023-6-s.jpg",
+          "large": "images/products/puku-023-6.jpg"
+        },
+        {
+          "small": "images/products/puku-023-7-s.jpg",
+          "large": "images/products/puku-023-7.jpg"
+        },
+        {
+          "small": "images/products/puku-023-8-s.jpg",
+          "large": "images/products/puku-023-8.jpg"
+        },
+        {
+          "small": "images/products/puku-023-9-s.jpg",
+          "large": "images/products/puku-023-9.jpg"
+        },
+        {
+          "small": "images/products/puku-023-10-s.jpg",
+          "large": "images/products/puku-023-10.jpg"
+        }
+      ],
+      "name": {
+        "fi": "Naistenvaate uudelle vuodelle",
+        "en": "Women\u0027s Clothing for the New Year",
+        "fa": "لباس زنانه برای سال نو"
+      },
+      "desc": {
+        "fi": "Otamme uuden vuoden vastaan uudella kauneudella. Tänään on tämän vuoden kirjan viimeinen sivu... 31.12.2026. Toivon, että elämänne uusi luku on täynnä asioita, joita olette odottaneet pitkään.",
+        "en": "We welcome the new year with a fresh beauty. Today is the last page of this year\u0027s book... 31.12.2026. I hope the new chapter of your life is full of the things you have been waiting for a long time.",
+        "fa": "با یک زیبایی تازه به استقبال سال نو می‌ریم. ❤️✨\nامروز آخرین صفحه از کتاب امساله… 31.12.2026\nامیدوارم فصل جدید زندگی‌تون پر از اتفاق‌هایی باشه که مدت‌ها منتظرشون بودین\uD83C\uDF37\n\uD83E\uDD42✨\uD83C\uDF86❤️\uD83D\uDD4A️\uD83C\uDF39"
+      }
+    },
     {
       "id": "puku-022",
       "category": "naiset",
