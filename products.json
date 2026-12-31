@@ -1,11 +1,63 @@
 {
   "version": 1,
-  "updated": "2026-12-28T12.30.58\u002B02:00",
+  "updated": "2026-12-31T15.55.04\u002B02:00",
   "counters": {
-    "puku": 21,
+    "puku": 22,
     "koru": 1
   },
   "products": [
+    {
+      "id": "puku-022",
+      "category": "naiset",
+      "published": "2026-12-31T15.54.52\u002B02:00",
+      "sold": null,
+      "price": null,
+      "source": "20261230-200456-fa63",
+      "images": [
+        {
+          "small": "images/products/puku-022-1-s.jpg",
+          "large": "images/products/puku-022-1.jpg"
+        },
+        {
+          "small": "images/products/puku-022-2-s.jpg",
+          "large": "images/products/puku-022-2.jpg"
+        },
+        {
+          "small": "images/products/puku-022-3-s.jpg",
+          "large": "images/products/puku-022-3.jpg"
+        },
+        {
+          "small": "images/products/puku-022-4-s.jpg",
+          "large": "images/products/puku-022-4.jpg"
+        },
+        {
+          "small": "images/products/puku-022-5-s.jpg",
+          "large": "images/products/puku-022-5.jpg"
+        },
+        {
+          "small": "images/products/puku-022-6-s.jpg",
+          "large": "images/products/puku-022-6.jpg"
+        },
+        {
+          "small": "images/products/puku-022-7-s.jpg",
+          "large": "images/products/puku-022-7.jpg"
+        },
+        {
+          "small": "images/products/puku-022-8-s.jpg",
+          "large": "images/products/puku-022-8.jpg"
+        }
+      ],
+      "name": {
+        "fi": "Hazaragi-tyylinen asu",
+        "en": "Hazaragi-Inspired Outfit",
+        "fa": "لباس به سبک هزارگی"
+      },
+      "desc": {
+        "fi": "Historian sydämestä noussut ja nykyajan taiteella uudelleen eloon herätetty asu, jonka langoissa kulkee tuhansien vuosien aitouden tarina. Se on saanut innoituksensa vanhimmasta hazaralaisesta morsiuspuvusta. Kun puemme sen ylleen, annamme uuden värin äitiemme ja isoäitiemme muistoille.",
+        "en": "Risen from the heart of history and brought back to life through today\u0027s art, this garment carries the story of thousands of years of authenticity in its very threads. It is inspired by the oldest Hazaragi wedding dress. By wearing it, we give fresh colour to the memories of our mothers and grandmothers.",
+        "fa": "از دل تاریخ برخاسته، با هنر امروز دوباره جان گرفته؛ لباسی که قصه‌ی هزاران سال اصالت را در تار و پودش دارد✨\uD83D\uDCAF\nبر گرفته شده از  قدمی ترین لباس عروس هزارگی   که با پوشیدنش رنگ دوباره برخاطرات مادر و مادر کلانهایمان میزنیم ✨\uD83D\uDE0E"
+      }
+    },
     {
       "id": "puku-021",
       "category": "naiset",
